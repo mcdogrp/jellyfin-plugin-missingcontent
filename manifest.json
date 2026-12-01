@@ -1,0 +1,29 @@
+[
+  {
+    "guid": "254d5874-5283-4dce-9f9a-6c145014092b",
+    "name": "Missing Content",
+    "description": "Scans your TV and movie libraries against TMDb and shows every missing episode, season and collection movie on a dashboard.",
+    "overview": "Find missing episodes, seasons and collection movies",
+    "owner": "McDonaldGroup",
+    "category": "General",
+    "imageUrl": "https://raw.githubusercontent.com/mcdogrp/jellyfin-plugin-missingcontent/main/assets/thumb.jpg",
+    "versions": [
+      {
+        "version": "1.0.16.0",
+        "changelog": "Built-in plugin repository so Jellyfin's plugin page shows McDonaldGroup as the developer (setup in Settings \u2192 Plugin repository)",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://raw.githubusercontent.com/mcdogrp/jellyfin-plugin-missingcontent/main/releases/missing-content_1.0.16.0.zip",
+        "checksum": "568e61ba62d3ab824bf3c77143880aca",
+        "timestamp": "2026-11-30T22:49:00Z"
+      },
+      {
+        "version": "1.0.14.0",
+        "changelog": "New plugin icon in Jellyfin's plugin library; About tab uses the same logo",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://raw.githubusercontent.com/mcdogrp/jellyfin-plugin-missingcontent/main/releases/missing-content_1.0.14.0.zip",
+        "checksum": "bfd1fd5d6e7b3b5f3e7dfed084267ef1",
+        "timestamp": "2026-11-30T20:55:20Z"
+      }
+    ]
+  }
+]
