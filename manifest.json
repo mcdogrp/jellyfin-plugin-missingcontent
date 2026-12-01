@@ -9,6 +9,14 @@
     "imageUrl": "https://raw.githubusercontent.com/mcdogrp/jellyfin-plugin-missingcontent/main/assets/thumb.jpg",
     "versions": [
       {
+        "version": "1.0.17.0",
+        "changelog": "About tab redesigned to match Media Analysis: banner logo, details table (version, last scan, counts) and a two-column layout",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://raw.githubusercontent.com/mcdogrp/jellyfin-plugin-missingcontent/main/releases/missing-content_1.0.17.0.zip",
+        "checksum": "a714d53199b85c58dd5997d229a12337",
+        "timestamp": "2026-12-01T18:35:51Z"
+      },
+      {
         "version": "1.0.16.0",
         "changelog": "Built-in plugin repository so Jellyfin's plugin page shows McDonaldGroup as the developer (setup in Settings \u2192 Plugin repository)",
         "targetAbi": "10.11.0.0",

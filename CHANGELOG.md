@@ -3,6 +3,11 @@
 Versions are `MAJOR.MINOR.BUILD.0`. Every update bumps BUILD unless it's marked as a minor or major release.
 The first line under the newest version is shown in Jellyfin's plugin details.
 
+## 1.0.17.0
+- About tab redesigned to match Media Analysis: banner logo, details table (version, last scan, counts) and a two-column layout
+- Generic examples instead of real titles; website link now goes to mcdonaldgroup.ca/jellyfin
+- New "Install new versions automatically" setting (Settings → Updates); off by default, so auto-update is opt-in
+
 ## 1.0.16.0
 - Built-in plugin repository so Jellyfin's plugin page shows McDonaldGroup as the developer (setup in Settings → Plugin repository)
 
