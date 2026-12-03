@@ -3,6 +3,11 @@
 Versions are `MAJOR.MINOR.BUILD.0`. Every update bumps BUILD unless it's marked as a minor or major release.
 The first line under the newest version is shown in Jellyfin's plugin details.
 
+## 1.0.18.0
+- New opt-in setting to show missing TV episodes inside Jellyfin's own season views (Settings → Show in Jellyfin's TV views)
+- Placeholder episodes and seasons are added after each scan, follow your specials, unaired, grace and ignore settings, and disappear once the real episode is added
+- "Remove all placeholder episodes" button to clean them up at any time
+
 ## 1.0.17.0
 - About tab redesigned to match Media Analysis: banner logo, details table (version, last scan, counts) and a two-column layout
 - Generic examples instead of real titles; website link now goes to mcdonaldgroup.ca/jellyfin
