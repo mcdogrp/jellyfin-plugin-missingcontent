@@ -3,6 +3,10 @@
 Versions are `MAJOR.MINOR.BUILD.0`. Every update bumps BUILD unless it's marked as a minor or major release.
 The first line under the newest version is shown in Jellyfin's plugin details.
 
+## 1.0.19.0
+- Hide individual episodes: each missing episode has an eye icon that hides it or shows it again
+- Hidden episodes stay on the card (dimmed) so they can be un-hidden, but are left out of every count, the CSV export and the placeholder episodes in Jellyfin
+
 ## 1.0.18.0
 - New opt-in setting to show missing TV episodes inside Jellyfin's own season views (Settings → Show in Jellyfin's TV views)
 - Placeholder episodes and seasons are added after each scan, follow your specials, unaired, grace and ignore settings, and disappear once the real episode is added

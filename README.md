@@ -22,7 +22,7 @@ Jellyfin will offer new versions automatically from then on.
 
 ## Install manually
 1. Download the newest zip from [`releases/`](releases/).
-2. In Jellyfin's `plugins` folder create a folder named `MissingContent_<version>` (e.g. `MissingContent_1.0.18.0`) and unzip into it
+2. In Jellyfin's `plugins` folder create a folder named `MissingContent_<version>` (e.g. `MissingContent_1.0.19.0`) and unzip into it
    (Docker *linuxserver* image: `<config>/data/plugins`, official image: `<config>/plugins`, native: `/var/lib/jellyfin/plugins`).
 3. Restart Jellyfin.
 

@@ -9,6 +9,14 @@
     "imageUrl": "https://raw.githubusercontent.com/mcdogrp/jellyfin-plugin-missingcontent/main/assets/thumb.jpg",
     "versions": [
       {
+        "version": "1.0.19.0",
+        "changelog": "Hide individual episodes: each missing episode has an eye icon that hides it or shows it again",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://raw.githubusercontent.com/mcdogrp/jellyfin-plugin-missingcontent/main/releases/missing-content_1.0.19.0.zip",
+        "checksum": "85afc9abf8445c8e414c76106d23ef80",
+        "timestamp": "2026-12-05T03:01:49Z"
+      },
+      {
         "version": "1.0.18.0",
         "changelog": "New opt-in setting to show missing TV episodes inside Jellyfin's own season views (Settings \u2192 Show in Jellyfin's TV views)",
         "targetAbi": "10.11.0.0",
